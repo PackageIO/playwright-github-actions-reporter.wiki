@@ -1,5 +1,3 @@
-## Publishing
-
 Configure an npm Trusted Publisher for the `@therootsoft/playwright-github-actions-reporter` package with GitHub Actions as the provider, owner `TheRootSoft`, repository `playwright-github-actions-reporter`, and workflow file `release_package.yml`. The workflow uses GitHub Actions OIDC, so no npm token secret is needed.
 
 For the initial `1.0.0` release, first commit and push the package contents to `main`, then create and push the matching tag:
